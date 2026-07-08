@@ -42,7 +42,7 @@ export default function Faq() {
                     <motion.span
                       animate={{ rotate: isOpen ? 45 : 0 }}
                       transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                      className="shrink-0 text-brass"
+                      className="shrink-0 text-chrome"
                     >
                       <Plus size={22} />
                     </motion.span>

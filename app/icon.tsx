@@ -19,7 +19,7 @@ export default function Icon() {
       >
         <div
           style={{
-            color: "#c9a877",
+            color: "#d7dee2",
             fontSize: 20,
             fontWeight: 700,
             fontFamily: "Georgia, serif",

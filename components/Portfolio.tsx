@@ -33,9 +33,9 @@ export default function Portfolio() {
             <Reveal key={deal.id} variant="up" delay={(i % 3) * 0.08}>
               <div
                 data-cursor-hover
-                className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-navy-line/60 bg-navy-card/60 p-7 backdrop-blur-sm transition-all duration-500 hover:-translate-y-1.5 hover:border-brass/40 hover:bg-navy-card"
+                className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-navy-line/60 bg-navy-card/60 p-7 backdrop-blur-sm transition-all duration-500 hover:-translate-y-1.5 hover:border-chrome/40 hover:bg-navy-card"
               >
-                <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-brass/0 blur-2xl transition-all duration-500 group-hover:bg-brass/10" />
+                <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-chrome/0 blur-2xl transition-all duration-500 group-hover:bg-chrome/10" />
 
                 <div className="relative flex items-start justify-between">
                   <span className="font-mono text-[11px] text-fog-dark">
@@ -43,7 +43,7 @@ export default function Portfolio() {
                   </span>
                   <ArrowUpRight
                     size={18}
-                    className="text-fog-dark transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brass"
+                    className="text-fog-dark transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-chrome"
                   />
                 </div>
 
@@ -59,7 +59,7 @@ export default function Portfolio() {
                     <p className="font-mono text-[10px] uppercase tracking-widest text-fog-dark">
                       Enterprise Value
                     </p>
-                    <p className="mt-1 font-display text-2xl font-bold text-brass">
+                    <p className="mt-1 font-display text-2xl font-bold text-chrome">
                       {deal.ev}
                     </p>
                   </div>

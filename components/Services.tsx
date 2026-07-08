@@ -25,10 +25,10 @@ export default function Services() {
                 data-cursor-hover
                 className="group grid grid-cols-1 gap-4 py-9 transition-colors sm:grid-cols-[80px_1fr_1fr] sm:gap-8"
               >
-                <span className="font-mono text-sm text-brass">
+                <span className="font-mono text-sm text-chrome">
                   {service.id}
                 </span>
-                <h3 className="font-display text-2xl font-bold text-white transition-colors group-hover:text-brass sm:text-3xl">
+                <h3 className="font-display text-2xl font-bold text-white transition-colors group-hover:text-chrome sm:text-3xl">
                   {service.title}
                 </h3>
                 <p className="max-w-md text-sm leading-relaxed text-fog">

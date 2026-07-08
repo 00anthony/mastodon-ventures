@@ -29,8 +29,8 @@ export default function SectionHeading({
       )}
     >
       <Reveal variant="fade" duration={0.6}>
-        <span className="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-brass">
-          <span className="h-px w-8 bg-brass/60" />
+        <span className="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-chrome">
+          <span className="h-px w-8 bg-chrome/60" />
           {eyebrow}
         </span>
       </Reveal>
@@ -44,7 +44,9 @@ export default function SectionHeading({
           {italicWord ? (
             <>
               {parts[0]}
-              <em className="font-normal italic text-brass">{italicWord}</em>
+              <em className="bg-chrome-gradient bg-[length:200%_auto] bg-clip-text font-normal italic text-transparent animate-shimmer">
+                {italicWord}
+              </em>
               {parts[1]}
             </>
           ) : (

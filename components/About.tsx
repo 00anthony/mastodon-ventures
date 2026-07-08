@@ -64,7 +64,7 @@ export default function About() {
                 className="pointer-events-none absolute inset-0 opacity-60"
                 style={{
                   backgroundImage:
-                    "radial-gradient(circle at 20% 20%, rgba(201,168,119,0.12), transparent 55%)",
+                    "radial-gradient(circle at 20% 20%, rgba(183,194,202,0.12), transparent 55%)",
                 }}
               />
               <div className="relative grid grid-cols-2 gap-8">
@@ -102,12 +102,12 @@ export default function About() {
             <Reveal key={partner.name} variant="up" delay={i * 0.08}>
               <div
                 data-cursor-hover
-                className="rounded-2xl border border-navy-line/60 bg-navy-card/40 p-7 transition-colors duration-500 hover:border-brass/30"
+                className="rounded-2xl border border-navy-line/60 bg-navy-card/40 p-7 transition-colors duration-500 hover:border-chrome/30"
               >
                 <h3 className="font-display text-lg font-bold text-white">
                   {partner.name}
                 </h3>
-                <p className="mt-1 font-mono text-[10px] uppercase tracking-widest text-brass">
+                <p className="mt-1 font-mono text-[10px] uppercase tracking-widest text-chrome">
                   {partner.role}
                 </p>
                 <p className="mt-4 text-sm leading-relaxed text-fog">

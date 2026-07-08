@@ -24,9 +24,9 @@ export default function Reviews() {
             <Reveal key={i} variant="up" delay={(i % 2) * 0.1}>
               <div
                 data-cursor-hover
-                className="relative flex h-full flex-col justify-between rounded-2xl border border-navy-line/60 bg-navy-card/40 p-9 backdrop-blur-sm transition-colors duration-500 hover:border-brass/30"
+                className="relative flex h-full flex-col justify-between rounded-2xl border border-navy-line/60 bg-navy-card/40 p-9 backdrop-blur-sm transition-colors duration-500 hover:border-chrome/30"
               >
-                <Quote className="mb-6 text-brass/50" size={28} />
+                <Quote className="mb-6 text-chrome/50" size={28} />
                 <p className="font-display text-xl italic leading-relaxed text-white sm:text-2xl">
                   &ldquo;{review.quote}&rdquo;
                 </p>

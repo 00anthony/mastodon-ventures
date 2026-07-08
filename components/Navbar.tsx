@@ -42,7 +42,10 @@ export default function Navbar() {
           data-cursor-hover
           className="font-display text-xl font-bold tracking-tight text-white"
         >
-          Mastodon <span className="text-brass">Ventures</span>
+          Mastodon{" "}
+          <span className="bg-chrome-gradient bg-clip-text text-transparent">
+            Ventures
+          </span>
         </a>
 
         <nav className="hidden items-center gap-9 lg:flex">
@@ -61,7 +64,7 @@ export default function Navbar() {
         <a
           href="#contact"
           data-cursor-hover
-          className="hidden rounded-full border border-brass/50 px-6 py-2.5 font-mono text-[11px] uppercase tracking-widest text-brass transition-all hover:bg-brass hover:text-navy-deep lg:inline-block"
+          className="hidden rounded-full border border-chrome/50 bg-[length:200%_auto] bg-left px-6 py-2.5 font-mono text-[11px] uppercase tracking-widest text-chrome transition-[background-position,color] duration-700 hover:bg-chrome-gradient hover:bg-right hover:text-navy-deep lg:inline-block"
         >
           Start a Conversation
         </a>
@@ -99,7 +102,7 @@ export default function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setOpen(false)}
-                className="mt-6 rounded-full border border-brass/50 px-6 py-3 text-center font-mono text-[11px] uppercase tracking-widest text-brass"
+                className="mt-6 rounded-full border border-chrome/50 px-6 py-3 text-center font-mono text-[11px] uppercase tracking-widest text-chrome"
               >
                 Start a Conversation
               </a>

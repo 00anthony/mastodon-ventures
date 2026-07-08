@@ -14,7 +14,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 border-b border-navy-line/50 pb-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.6fr_0.6fr_0.8fr]">
           <div>
             <a href="#top" className="font-display text-2xl font-bold text-white">
-              Mastodon <span className="text-brass">Ventures</span>
+              Mastodon{" "}
+              <span className="bg-chrome-gradient bg-clip-text text-transparent">
+                Ventures
+              </span>
             </a>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-fog">
               Strategic advisory for restaurant acquisitions, recapitalizations,

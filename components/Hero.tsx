@@ -15,7 +15,7 @@ export default function Hero() {
         className="pointer-events-none absolute inset-0"
         style={{
           backgroundImage:
-            "radial-gradient(ellipse 60% 50% at 70% 20%, rgba(201,168,119,0.08), transparent), radial-gradient(ellipse 50% 40% at 10% 80%, rgba(148,163,172,0.06), transparent)",
+            "radial-gradient(ellipse 60% 50% at 70% 20%, rgba(183,194,202,0.08), transparent), radial-gradient(ellipse 50% 40% at 10% 80%, rgba(148,163,172,0.06), transparent)",
         }}
       />
       <div
@@ -30,8 +30,8 @@ export default function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-4 lg:px-10">
         <div>
           <Reveal variant="fade" duration={0.6}>
-            <span className="mb-7 inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-brass">
-              <span className="h-px w-8 bg-brass/60" />
+            <span className="mb-7 inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-chrome">
+              <span className="h-px w-8 bg-chrome/60" />
               Strategic Advisory &middot; Restaurant M&amp;A
             </span>
           </Reveal>
@@ -46,7 +46,7 @@ export default function Hero() {
               Capital discipline
             </motion.span>
             <motion.span
-              className="block italic text-brass"
+              className="block bg-chrome-gradient bg-[length:200%_auto] bg-clip-text italic text-transparent animate-shimmer"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.25 }}
@@ -77,7 +77,7 @@ export default function Hero() {
               <a
                 href="#contact"
                 data-cursor-hover
-                className="group inline-flex items-center gap-2 rounded-full bg-brass px-8 py-4 font-mono text-[11px] uppercase tracking-widest text-navy-deep transition-transform hover:scale-[1.03]"
+                className="group inline-flex items-center gap-2 rounded-full bg-chrome-gradient bg-[length:200%_auto] bg-left px-8 py-4 font-mono text-[11px] uppercase tracking-widest text-navy-deep transition-[background-position,transform] duration-700 hover:scale-[1.03] hover:bg-right"
               >
                 Start a Conversation
                 <ArrowDownRight
@@ -120,7 +120,7 @@ export default function Hero() {
         </div>
 
         <motion.div
-          className="relative hidden h-172 w-162 lg:block"
+          className="relative hidden h-[560px] lg:block overflow-visible z-100"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}

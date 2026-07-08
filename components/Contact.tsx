@@ -70,7 +70,7 @@ export default function Contact() {
                     key={s}
                     href="#"
                     data-cursor-hover
-                    className="inline-flex items-center gap-1 rounded-full border border-navy-line/70 px-4 py-2 font-mono text-[10px] uppercase tracking-widest text-fog transition-colors hover:border-brass/50 hover:text-brass"
+                    className="inline-flex items-center gap-1 rounded-full border border-navy-line/70 px-4 py-2 font-mono text-[10px] uppercase tracking-widest text-fog transition-colors hover:border-chrome/50 hover:text-chrome"
                   >
                     {s}
                     <ArrowUpRight size={12} />
@@ -102,7 +102,7 @@ export default function Contact() {
                       <input
                         required
                         type="text"
-                        className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-brass"
+                        className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-chrome"
                       />
                     </div>
                     <div>
@@ -111,7 +111,7 @@ export default function Contact() {
                       </label>
                       <input
                         type="text"
-                        className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-brass"
+                        className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-chrome"
                       />
                     </div>
                   </div>
@@ -122,7 +122,7 @@ export default function Contact() {
                     <input
                       required
                       type="email"
-                      className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-brass"
+                      className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-chrome"
                     />
                   </div>
                   <div>
@@ -132,7 +132,7 @@ export default function Contact() {
                     <select
                       required
                       defaultValue=""
-                      className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-brass [&>option]:bg-navy-deep"
+                      className="w-full border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-chrome [&>option]:bg-navy-deep"
                     >
                       <option value="" disabled>
                         Select a range
@@ -149,13 +149,13 @@ export default function Contact() {
                     </label>
                     <textarea
                       rows={3}
-                      className="w-full resize-none border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-brass"
+                      className="w-full resize-none border-b border-navy-line/70 bg-transparent py-2.5 text-white outline-none transition-colors focus:border-chrome"
                     />
                   </div>
                   <button
                     type="submit"
                     data-cursor-hover
-                    className="group mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brass px-8 py-4 font-mono text-[11px] uppercase tracking-widest text-navy-deep transition-transform hover:scale-[1.01] sm:w-auto"
+                    className="group mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-chrome-gradient bg-[length:200%_auto] bg-left px-8 py-4 font-mono text-[11px] uppercase tracking-widest text-navy-deep transition-[background-position,transform] duration-700 hover:scale-[1.01] hover:bg-right sm:w-auto"
                   >
                     Send Message
                     <ArrowUpRight

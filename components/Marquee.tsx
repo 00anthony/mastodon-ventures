@@ -20,7 +20,7 @@ export default function Marquee() {
               className="flex items-center gap-14 whitespace-nowrap font-display text-lg text-fog-dark/70"
             >
               {name}
-              <span className="h-1 w-1 rounded-full bg-brass/40" />
+              <span className="h-1 w-1 rounded-full bg-chrome/40" />
             </span>
           ))}
         </div>

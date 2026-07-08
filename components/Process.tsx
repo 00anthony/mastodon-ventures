@@ -53,14 +53,18 @@ export default function Process() {
         <div className="mx-auto max-w-7xl px-0 lg:px-10">
           <div className="px-6 lg:px-0">
             <Reveal variant="fade" duration={0.6}>
-              <span className="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-brass">
-                <span className="h-px w-8 bg-brass/60" />
+              <span className="mb-4 flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest2 text-chrome">
+                <span className="h-px w-8 bg-chrome/60" />
                 The Ledger
               </span>
             </Reveal>
             <Reveal variant="up" delay={0.08}>
               <h2 className="font-display text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Five stages, <em className="font-normal italic text-brass">one</em> timeline
+                Five stages,{" "}
+                <em className="bg-chrome-gradient bg-[length:200%_auto] bg-clip-text font-normal italic text-transparent animate-shimmer">
+                  one
+                </em>{" "}
+                timeline
               </h2>
             </Reveal>
             <Reveal variant="up" delay={0.16}>
@@ -79,10 +83,10 @@ export default function Process() {
               <div
                 key={step.id}
                 data-cursor-hover
-                className="group relative flex w-full shrink-0 flex-col justify-between rounded-2xl border border-navy-line/60 bg-navy-card/50 p-8 backdrop-blur-sm transition-colors duration-500 hover:border-brass/40 lg:h-[420px] lg:w-[380px]"
+                className="group relative flex w-full shrink-0 flex-col justify-between rounded-2xl border border-navy-line/60 bg-navy-card/50 p-8 backdrop-blur-sm transition-colors duration-500 hover:border-chrome/40 lg:h-[420px] lg:w-[380px]"
               >
                 <div className="flex items-start justify-between">
-                  <span className="font-display text-5xl font-bold text-navy-line transition-colors duration-500 group-hover:text-brass/40">
+                  <span className="font-display text-5xl font-bold text-navy-line transition-colors duration-500 group-hover:text-chrome/40">
                     {step.id}
                   </span>
                   <span className="rounded-full border border-navy-line/70 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-fog-dark">

@@ -18,7 +18,7 @@ export default function SplineFallback() {
         {[0, 1, 2, 3, 4, 5].map((i) => (
           <div
             key={i}
-            className="absolute inset-0 rounded-full border border-brass/25"
+            className="absolute inset-0 rounded-full border border-chrome/25"
             style={{
               transform: `rotateX(${i * 30}deg)`,
             }}
@@ -34,12 +34,12 @@ export default function SplineFallback() {
           />
         ))}
         <motion.div
-          className="absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brass"
+          className="absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-chrome"
           animate={{
             boxShadow: [
-              "0 0 20px 4px rgba(201,168,119,0.5)",
-              "0 0 40px 10px rgba(201,168,119,0.25)",
-              "0 0 20px 4px rgba(201,168,119,0.5)",
+              "0 0 20px 4px rgba(183,194,202,0.5)",
+              "0 0 40px 10px rgba(183,194,202,0.25)",
+              "0 0 20px 4px rgba(183,194,202,0.5)",
             ],
           }}
           transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
@@ -50,7 +50,7 @@ export default function SplineFallback() {
         className="absolute h-[420px] w-[420px] rounded-full sm:h-[540px] sm:w-[540px]"
         style={{
           background:
-            "radial-gradient(circle, rgba(201,168,119,0.12) 0%, rgba(201,168,119,0) 70%)",
+            "radial-gradient(circle, rgba(183,194,202,0.12) 0%, rgba(183,194,202,0) 70%)",
         }}
         animate={{ scale: [1, 1.08, 1] }}
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}

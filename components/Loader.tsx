@@ -72,7 +72,7 @@ export default function Loader() {
 
           <div className="relative mt-10 h-px w-52 overflow-hidden bg-navy-line sm:w-64">
             <motion.div
-              className="absolute inset-y-0 left-0 bg-brass"
+              className="absolute inset-y-0 left-0 bg-chrome"
               style={{ width: `${progress}%` }}
               transition={{ ease: "linear" }}
             />

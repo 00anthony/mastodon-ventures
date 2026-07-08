@@ -87,20 +87,20 @@ export default function CursorFollower() {
     <>
       <div
         ref={dotRef}
-        className="pointer-events-none fixed left-0 top-0 z-[100] h-[6px] w-[6px] rounded-full bg-brass"
+        className="pointer-events-none fixed left-0 top-0 z-[100] h-[6px] w-[6px] rounded-full bg-chrome"
         aria-hidden
       />
       <div
         ref={ringRef}
         className={`pointer-events-none fixed left-0 top-0 z-[100] h-9 w-9 rounded-full border transition-[width,height,border-color] duration-200 ${
-          hovering ? "border-brass " : "border-fog/50"
+          hovering ? "border-chrome scale-125" : "border-fog/50"
         }`}
         aria-hidden
       />
       {bills.map((b) => (
         <span
           key={b.id}
-          className="pointer-events-none fixed z-[100] animate-billFly select-none font-mono text-[11px] font-medium text-brass"
+          className="pointer-events-none fixed z-[100] animate-billFly select-none font-mono text-[11px] font-medium text-chrome"
           style={
             {
               left: b.x - 8,
