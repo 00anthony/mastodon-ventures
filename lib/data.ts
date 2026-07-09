@@ -18,6 +18,29 @@ export type Deal = {
   ev: string;
   type: string;
   units: string;
+  /**
+   * Path under /public to a client logo, e.g. "/portfolio/logos/casa-verde.png".
+   * Leave undefined to fall back to the generated monogram placeholder —
+   * see components/DealLogo.tsx. Drop real logo files in
+   * public/portfolio/logos/ and point here once you have them.
+   */
+  logo?: string;
+  /**
+   * Path under /public to a background photo shown at low opacity behind
+   * the card content, e.g. "/portfolio/backgrounds/casa-verde.jpg". Leave
+   * undefined to fall back to the default subtle texture placeholder.
+   * Drop real photos in public/portfolio/backgrounds/ and point here.
+   */
+  backgroundImage?: string;
+  /**
+   * Optional metallic highlight badge — use whatever's most compelling for
+   * that deal: headquarters, timeline, industry vertical, a growth metric,
+   * anything worth calling out beyond the standard EV/type/units footer.
+   */
+  highlight?: {
+    label: string;
+    value: string;
+  };
 };
 
 export const deals: Deal[] = [
@@ -28,6 +51,8 @@ export const deals: Deal[] = [
     ev: "$86M",
     type: "Sell-Side Advisory",
     units: "42 units",
+    backgroundImage: "/portfolio/backgrounds/blurred-small-empty-restaurant.jpg",
+    highlight: { label: "Headquarters", value: "Austin, TX" },
   },
   {
     id: "02",
@@ -36,6 +61,8 @@ export const deals: Deal[] = [
     ev: "$214M",
     type: "Recapitalization",
     units: "68 units",
+    backgroundImage: "/portfolio/backgrounds/empty-restaurant.jpg",
+    highlight: { label: "Timeline", value: "14 weeks" },
   },
   {
     id: "03",
@@ -44,6 +71,8 @@ export const deals: Deal[] = [
     ev: "$340M",
     type: "Buy-Side Advisory",
     units: "5 concepts",
+    backgroundImage: "/portfolio/backgrounds/commercial-kitchen-light.jpg",
+    highlight: { label: "EBITDA Margin", value: "18.4%" },
   },
   {
     id: "04",
@@ -52,6 +81,8 @@ export const deals: Deal[] = [
     ev: "$58M",
     type: "Sell-Side Advisory",
     units: "19 units",
+    backgroundImage: "/portfolio/backgrounds/fancy-restaurant.jpg",
+    highlight: { label: "Same-Store Sales", value: "+11% YoY" },
   },
   {
     id: "05",
@@ -60,6 +91,8 @@ export const deals: Deal[] = [
     ev: "$128M",
     type: "Growth Equity",
     units: "27 units",
+    backgroundImage: "/portfolio/backgrounds/silhoutted-beachside-restaurant.png",
+    highlight: { label: "Headquarters", value: "Charleston, SC" },
   },
   {
     id: "06",
@@ -68,6 +101,8 @@ export const deals: Deal[] = [
     ev: "$395M",
     type: "Sell-Side Advisory",
     units: "210 units",
+    backgroundImage: "/portfolio/backgrounds/food-truck.png",
+    highlight: { label: "Timeline", value: "22 weeks" },
   },
 ];
 
