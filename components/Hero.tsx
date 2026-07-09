@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
 import SplineScene from "./SplineScene";
 import Reveal from "./Reveal";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -11,6 +12,16 @@ export default function Hero() {
       id="top"
       className="relative flex min-h-screen items-center overflow-hidden bg-navy-deep pt-28"
     >
+      <div className="absolute top-0 left-0 w-full h-full z-0">
+        <Image
+          src='/dark-skyline.avif'
+          alt="Background"
+          fill
+          quality={75} // adjust for file size
+          priority // optional: keeps LCP fast if this is above the fold
+          className='object-cover object-center transition-opacity duration-1000 opacity-10'
+        />
+      </div>
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -26,6 +37,7 @@ export default function Hero() {
           backgroundSize: "64px 64px",
         }}
       />
+      
 
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-4 lg:px-10">
         <div>
@@ -46,7 +58,7 @@ export default function Hero() {
               Capital discipline
             </motion.span>
             <motion.span
-              className="block bg-chrome-gradient bg-[length:200%_auto] bg-clip-text italic text-transparent animate-shimmer"
+              className="block bg-chrome-gradient bg-[length:25%_auto] bg-clip-text italic text-transparent "
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.25 }}
@@ -120,7 +132,7 @@ export default function Hero() {
         </div>
 
         <motion.div
-          className="relative hidden h-[560px] lg:block overflow-visible z-100"
+          className="relative hidden h-172 lg:block overflow-visible z-100 -mx-14 "
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
