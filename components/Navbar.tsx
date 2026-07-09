@@ -37,18 +37,18 @@ export default function Navbar() {
           : "border-b border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 pt-4 pb-2 lg:px-10">
         <a
           href="#top"
           data-cursor-hover
-          className="font-display text-xl font-bold tracking-tight text-white flex items-center gap-2 "
+          className=" font-display text-xl font-bold tracking-tight text-white flex items-center gap-2 "
         >
-          <div className="mb-4 -mt-4 -ml-8 -mr-14 rounded-lg flex items-center justify-center text-white ">
+          <div className="mb-3 -mt-4 -ml-6 -mr-11 rounded-lg flex items-center justify-center text-white ">
             <Image
               src="/mastodon-silhouette.png"
               alt='logo'
               height={100}
-              width={120}
+              width={100}
               className=''
             />
           </div>
