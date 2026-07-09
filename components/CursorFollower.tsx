@@ -93,7 +93,7 @@ export default function CursorFollower() {
       <div
         ref={ringRef}
         className={`pointer-events-none fixed left-0 top-0 z-[100] h-9 w-9 rounded-full border transition-[width,height,border-color] duration-200 ${
-          hovering ? "border-chrome scale-125" : "border-fog/50"
+          hovering ? "border-chrome" : "border-fog/50"
         }`}
         aria-hidden
       />
