@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 
 const links = [
   { label: "Portfolio", href: "#portfolio" },
@@ -40,8 +41,17 @@ export default function Navbar() {
         <a
           href="#top"
           data-cursor-hover
-          className="font-display text-xl font-bold tracking-tight text-white"
+          className="font-display text-xl font-bold tracking-tight text-white flex items-center gap-2 "
         >
+          <div className="mb-4 -mt-4 -ml-8 -mr-14 rounded-lg flex items-center justify-center text-white ">
+            <Image
+              src="/mastodon-silhouette.png"
+              alt='logo'
+              height={100}
+              width={120}
+              className=''
+            />
+          </div>
           Mastodon{" "}
           <span className="bg-chrome-gradient bg-clip-text text-transparent">
             Ventures
