@@ -4,7 +4,7 @@ export default function Marquee() {
   const row = [...pastClients, ...pastClients];
 
   return (
-    <section className="relative z-10 border-y border-navy-line/50 bg-navy-deep py-7">
+    <section className="mb-10 relative z-10 border-y border-navy-line/50 bg-navy-deep py-7">
       <div className="mb-5 px-6 lg:px-10">
         <p className="font-mono text-[10px] uppercase tracking-widest2 text-fog-dark">
           Trusted by operators and sponsors nationwide
